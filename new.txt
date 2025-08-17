@@ -1,0 +1,4 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+16:28:48	162/162	---M--	301	error ('Moved%20Permanently')	text/html	date:Sun,%2017%20Aug%202025%2021:28:47%20GMT	https://www.bgeneral.com/robots.txt		(from )
+16:28:48	162/162	---M--	301	error ('Moved%20Permanently')	text/html	date:Sun,%2017%20Aug%202025%2021:28:47%20GMT	https://www.bgeneral.com/	/storage/emulated/0/HTTrack/Websites/Bamcopy/www.bgeneral.com/index.html	(from )
+16:28:50	162/162	---M--	301	error ('Moved%20Permanently')	text/html	date:Sun,%2017%20Aug%202025%2021:28:49%20GMT	https://www.bgeneral.com/error-404/	/storage/emulated/0/HTTrack/Websites/Bamcopy/www.bgeneral.com/error-404/index.html	(from https://www.bgeneral.com/)

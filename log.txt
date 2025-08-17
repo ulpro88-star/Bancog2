@@ -1,0 +1,7 @@
+started stdio logging in file
+Mirror launched on Sun, 17 Aug 2025 16:28:46 by HTTrack Website Copier/3.49-2 [XR&CO'2014]
+mirroring https://www.bgeneral.com +*.png +*.gif +*.jpg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar with the wizard help..
+Done.
+Thanks for using HTTrack!
+status code 0, 0 errors, 8 warnings
+building top index to /storage/emulated/0/HTTrack/Websites/ using templates /storage/emulated/0/Android/data/com.httrack.android/cache/resources/
